@@ -1,6 +1,6 @@
 # Amazon Sales Analysis
 
-Cleaned Amazon India product data with SQL and built an interactive Power BI dashboard (DAX) to find the best-value products. Developed a **Value Score** metric that combines product rating and discount.
+Cleaned Amazon product data with SQL and built an interactive Power BI dashboard (DAX) to find the best-value products. Developed a **Value Score** metric that combines product rating and discount.
 
 ## What this project does
 - Cleans the raw product data with SQL (stored in the `.db` files)
@@ -19,7 +19,7 @@ Cleaned Amazon India product data with SQL and built an interactive Power BI das
 | `amazon sales analysis.pbix` | Power BI dashboard |
 | `amazon sales analysis.db` | SQL database used for cleaning |
 | `cl amazon.csv` | Cleaned dataset |
-| `dupe amazon.db` | Working copy used while handling duplicates |
+| `dupe amazon.db` | Second database file |
 
 ## Tools
 SQL, Power BI, DAX
